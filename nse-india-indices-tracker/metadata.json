@@ -1,0 +1,6 @@
+{
+  "name": "NSE India & Indices Tracker",
+  "description": "Live stock market quotes, NIFTY index analytics, weightages, option chain, FII/DII activity, and AI market commentary for NSE India and NSE Indices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
